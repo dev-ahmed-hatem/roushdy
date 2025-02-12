@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.ant-spin-dot-item {
+    @apply !bg-primary-600;
+}
+
+.text-input {
+    @apply border-2 p-3 text-base border-gray-200 hover:border-gray-200 focus:ring-0 focus:border-primary-400
+    focus-within:border-gray-200 font-cairo;
+}
+
+.text-input.error {
+    @apply border-red-200 focus:border-red-400;
+}
+
+.ant-pagination-item-active {
+    @apply !border-primary !border-2;
+}
+
+.ant-pagination button {
+    @apply hover:!border-primary hover:!text-primary;
+}
+
+.ant-select-dropdown {
+    z-index: 9999 !important;
+    overflow: visible !important;
+}
+
+.ant-select-outlined:not(.ant-select-disabled):not(
+        .ant-select-customize-input
+    ):not(.ant-pagination-size-changer)
+    .ant-select-selector {
+    @apply hover:!border-primary hover:!ring-primary
+    focus-within:!border-primary focus-within:!ring-primary focus-within:!shadow-primary-700;
+}
+
+.ant-select-item-option-selected {
+    @apply !bg-primary-200
+}

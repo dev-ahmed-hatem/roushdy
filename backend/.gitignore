@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env
+*.venv
+
+# Django stuff
+*.log
+local_settings.py
+
+# Database
+*.sqlite3
+*.db
+
+# Media / Static files
+media/
+static/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+
+# Secrets and environment files
+.env
+config/settings/local.py
+config/settings/dev.py
+
+# Python package files
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Celery task queue
+celerybeat-schedule
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Pytest / Unit test cache
+.pytest_cache/
+
+# MyPy type checking
+.mypy_cache/
+
+# Docker
+*.pid
+docker-compose.override.yml
+
+# Ignore compiled translations
+*.mo

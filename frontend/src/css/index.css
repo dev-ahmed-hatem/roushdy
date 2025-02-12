@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: "cairo";
+    src: url("/fonts/cairo/Cairo-Variable.ttf");
+}
+
+html,
+body {
+    direction: rtl;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "cairo";
+}
+
+*::-webkit-scrollbar {
+    height: 6px;
+    width: 6px;
+}
+
+*::-webkit-scrollbar-thumb {
+    background-color: theme(colors.primary.700);
+    border-radius: theme(borderRadius.DEFAULT);
+    width: 6px;
+}
+
+*::-webkit-scrollbar-track {
+    background-color: theme(colors.white);
+}
+
+.input-error {
+    @apply !border-red-400;
+}
+
+.input-error:focus {
+    @apply focus:!border-red-500;
+}
+
+.form-field-error {
+    @apply text-sm ps-4 text-red-600 h-5;
+}
