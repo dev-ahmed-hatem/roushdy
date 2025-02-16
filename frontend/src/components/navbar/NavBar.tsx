@@ -56,7 +56,8 @@ const NavBar: React.FC = () => {
         "
     >
       <Link to={"/"} className="logo inline-block">
-        <img src="./LOGO.png" alt="المنسى" />
+        <img src="./LOGO.png" className="w-20" alt="رشدي" />
+        {/* <h1 className="font-bold text-3xl"></h1> */}
       </Link>
       <ul className="links flex gap-x-2 md:gap-x-5 max-sm:hidden items-center">
         {navlinks.map((link, index) => (

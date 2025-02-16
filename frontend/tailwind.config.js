@@ -1,29 +1,29 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-    important: true,
-    content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
-    theme: {
-        extend: {
-            fontFamily: {
-                cairo: ["cairo"],
-            },
-            colors: {
-                primary: {
-                    DEFAULT: "#16a34a",
-                    50: "#f0fdf5",
-                    100: "#dcfce8",
-                    200: "#bbf7d1",
-                    300: "#86efad",
-                    400: "#4ade81",
-                    500: "#22c55e",
-                    600: "#16a34a",
-                    700: "#15803c",
-                    800: "#166533",
-                    900: "#14532b",
-                    950: "#052e14",
-                },
-            },
+  important: true,
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    extend: {
+      fontFamily: {
+        cairo: ["cairo"],
+      },
+      colors: {
+        primary: {
+          50: "#f7f4ef",
+          100: "#ebe5d6",
+          200: "#d9caaf",
+          300: "#c3a981",
+          400: "#b28c5d",
+          500: "#a3794f",
+          600: "#865e40",
+          700: "#704b38",
+          800: "#5f4034",
+          900: "#533830",
+          950: "#2f1e19",
+          DEFAULT: "#865e40",
         },
+      },
     },
-    plugins: [],
+  },
+  plugins: [],
 };

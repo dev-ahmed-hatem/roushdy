@@ -5,7 +5,7 @@ export const Hero = () => {
 
   return (
     <div
-      className="bg-gradient-to-b from-[#D9D9D9] to-[#D0F6C2] flex justify-between items-center gap-x-8 
+      className="bg-gradient-to-b from-[#D9D9D9] to-[#d3b198] flex justify-between items-center gap-x-8 
         p-10 md:px-10 md:py-20 lg:px-24 max-sm:flex-col-reverse max-sm:gap-y-8"
     >
       <div className="content flex flex-col gap-y-10 md:max-w-md lg:max-w-lg">
@@ -28,7 +28,7 @@ export const Hero = () => {
         )}
       </div>
       <div className="img">
-        <img src="./hero-img.png" />
+        <img src="./photo.jpeg" className="h-80 rounded-lg" />
       </div>
     </div>
   );

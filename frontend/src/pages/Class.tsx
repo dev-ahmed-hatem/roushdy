@@ -44,12 +44,12 @@ const Grade: React.FC = ({}) => {
 
   return (
     <div className="p-7 lg:p-10 max-w-7xl m-auto">
-      <div
+      {/* <div
         className="banner bg-gradient-to-b from-white to-[#D0F6C2] max-w-sm
              md:max-w-lg m-auto rounded-[50px] md:rounded-[70px] lg:rounded-[100px]"
       >
         <img src="hero-img.png" alt="" />
-      </div>
+      </div> */}
       <h1 className="font-bold text-3xl md:text-4xl mt-10">الصف {title}</h1>
       <h4 className="mt-4 text-lg">اختر درس وفعله باستخدام الكود</h4>
       <Sep className="my-8 md:my-12 lg:my-20" />

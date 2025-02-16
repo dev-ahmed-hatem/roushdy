@@ -33,7 +33,7 @@ const Player: React.FC<{ title: string; url: string }> = ({ title, url }) => {
         <DefaultVideoLayout
           noScrubGesture
           icons={defaultLayoutIcons}
-          thumbnails="https://image.mux.com/VZtzUzGRv02OhRnZCxcNg49OilvolTqdnFLEqBsTwaxU/storyboard.vtt"
+          // thumbnails="https://image.mux.com/VZtzUzGRv02OhRnZCxcNg49OilvolTqdnFLEqBsTwaxU/storyboard.vtt"
         />
       </MediaPlayer>
     </>

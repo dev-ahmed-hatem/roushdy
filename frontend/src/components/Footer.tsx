@@ -2,15 +2,15 @@ import { FaFacebook, FaTelegram, FaWhatsapp } from "react-icons/fa";
 
 const links = [
   {
-    url: "",
+    url: "https://wa.me/201145155273",
     icon: <FaWhatsapp />,
   },
   {
-    url: "",
+    url: "https://www.facebook.com/share/1EP6rh6XPS/",
     icon: <FaFacebook />,
   },
   {
-    url: "",
+    url: "https://t.me/+201145155273",
     icon: <FaTelegram />,
   },
 ];
@@ -20,14 +20,14 @@ const Footer = () => {
     <>
       <footer className="bg-black text-white p-10 sm:p-16 md:p-20 flex flex-col md:flex-row gap-10">
         <div className="text w-full md:w-2/3">
-          <h1 className="font-bold text-3xl mb-5">أ/ محمد المنسي</h1>
-          <p className="text-justify max-w-lg">
+          <h1 className="font-bold text-3xl mb-5">د/ أحمد رشدي</h1>
+          {/* <p className="text-justify max-w-lg">
             نقدم فرصًا تعليمية مميزة لتعليم اللغة الإنجليزية للصف الثالث
             الثانوي. استاذنا ومؤسس المنصة هو الأستاذ محمد المنسي، خبير بخبرة
             واسعة في مجال تعليم اللغة الإنجليزية. نحن نسعى جاهدين لتقديم تعليم
             ذو جودة عالية وفعّال يساعد الطلاب على تحقيق نجاحهم في مسار تعليمهم.
             انضم إلينا وكن جزءًا من رحلة التعلم والتفوق والتميز.
-          </p>
+          </p> */}
         </div>
         <div className="contact">
           <span className="font-bold text-xl mb-5 inline-block">تابعنا</span>
