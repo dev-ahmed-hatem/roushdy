@@ -9,13 +9,10 @@ export const Hero = () => {
         p-10 md:px-10 md:py-20 lg:px-24 max-sm:flex-col-reverse max-sm:gap-y-8"
     >
       <div className="content flex flex-col gap-y-10 md:max-w-md lg:max-w-lg">
-        <h1 className="font-bold text-2xl lg:text-4xl">
-          التفوق والإمتياز يبدأ الآن
-        </h1>
+        <h1 className="font-bold text-2xl lg:text-4xl">د/ أحمد رشدي</h1>
         <p className="text-lg lg:text-xl leading-9">
-          مرحبًا بك في منصة اللغة الإنجليـزية المرحلة الثانوية، حيث نقدم لك
-          تجربة تعليمية استثنائية تهدف إلى تطوير مهاراتك في اللغة الإنجليزية
-          بشكل شيق وفعّال.
+          مرحبًا بيك في محاضرات الهستولوجي مع د. أحمد رشدي، هنا هنشرحلك المادة
+          بطريقة سهلة وبسيطة، من غير تعقيد، عشان تفهمها بسرعة وبأقل مجهود!
         </p>
         {!storedUser && (
           <Link
